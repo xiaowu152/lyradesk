@@ -1,2 +1,3 @@
-lyradesk
+/lyradesk
 *.o
+build/

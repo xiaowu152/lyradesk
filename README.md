@@ -19,14 +19,45 @@ Lyra 的桌面层，单独成项目。纯 C + Xlib，没有 GTK、没有 Qt、�
 它不渲染窗口内容，只画装饰和桌面；客户端仍然是普通 X 客户端。没有合成，
 所以没有透明度、没有阴影、没有圆角窗口——画框是矩形的，标题栏是自绘的。
 
-## 构建
+## 安装
+
+### Debian / Ubuntu（APT）
+
+```sh
+echo "deb [trusted=yes] https://xiaowu152.github.io/lyradesk/ stable main" \
+  | sudo tee /etc/apt/sources.list.d/lyradesk.list
+sudo apt update
+sudo apt install lyradesk
+```
+
+这是本项目自建的静态源，没有 Debian 归档密钥，所以用 `[trusted=yes]`。
+也可以不添源，直接装下载下来的包：
+
+```sh
+sudo apt install ./lyradesk_0.1.1_amd64.deb
+```
+
+装完注销，在登录界面选 **LyraDesk**。它是 X11 窗口管理器，Wayland 会话用不了；
+Ubuntu 默认的 Wayland 登录项不会出现它，选 Xorg 或 LyraDesk 即可。
+
+### 从源码
 
 ```sh
 make            # -> ./lyradesk
-make install    # -> /usr/bin/lyradesk（DESTDIR 可指定根）
+sudo make install   # -> /usr/bin/lyradesk（DESTDIR 可指定根）
 ```
 
 依赖：`libX11`、`libXext`、`libm`，以及一个 C 编译器。没有别的。
+
+### 打包
+
+```sh
+tools/build-deb.sh     # build/lyradesk_0.1.1_amd64.deb
+tools/make-apt-repo.sh # docs/ 下的 APT 仓库（pool + dists/stable）
+```
+
+`debian/` 里有 control、changelog、copyright 和 X 会话文件；`[trusted=yes]`
+的取舍写在 `tools/make-apt-repo.sh` 的注释里。
 
 ## 运行
 

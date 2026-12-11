@@ -1,0 +1,14 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: lyradesk
+Source: https://github.com/xiaowu152/lyradesk
+
+Files: *
+Copyright: 2026 Lyra contributors
+License: MIT
+
+Files: src/font_data.c src/font_data.h src/font_cjk.c
+Copyright: 2010-2012 Google Corporation
+License: OFL-1.1
+ The glyph shapes are rendered from Noto Sans, Noto Sans Mono and Noto Sans
+ CJK SC.  The bitmap atlases are a Modified Version under the SIL Open Font
+ License 1.1; the licence text is in /usr/share/doc/lyradesk/OFL-1.1.txt.

@@ -1,0 +1,14 @@
+Origin: Lyra
+Label: LyraDesk
+Suite: stable
+Codename: stable
+Architectures: amd64
+Components: main
+Description: LyraDesk packages
+Date: Fri, 11 Dec 2026 12:05:37 +0000
+MD5Sum:
+ 3e77f94bd181808739fea1a22fc989db              886 main/binary-amd64/Packages
+ fae56cbabd1e28c8917bd86d6ff68dc0              579 main/binary-amd64/Packages.gz
+SHA256:
+ 067e4073f0a05efc6c8c68ca808391c139904dca6081f4125096dc9e2c00922d              886 main/binary-amd64/Packages
+ fb1f3c0915018d7618568b8063a83d004183d1fb69ca6e6460a8246388319e01              579 main/binary-amd64/Packages.gz

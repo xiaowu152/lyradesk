@@ -1,0 +1,6 @@
+[Desktop Entry]
+Name=LyraDesk
+Comment=Lyra's hand-drawn desktop
+Exec=/usr/bin/lyradesk
+Type=Application
+DesktopNames=LyraDesk

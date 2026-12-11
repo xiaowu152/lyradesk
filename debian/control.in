@@ -1,0 +1,18 @@
+Package: lyradesk
+Version: @VERSION@
+Architecture: @ARCH@
+Maintainer: Lyra contributors <xiaowu152@users.noreply.github.com>
+Installed-Size: @SIZE@
+Depends: libc6 (>= 2.34), libx11-6, libxext6
+Suggests: xterm
+Section: x11
+Priority: optional
+Homepage: https://github.com/xiaowu152/lyradesk
+Description: hand-drawn X11 desktop layer from Lyra
+ LyraDesk is a small window manager and desktop shell: a centred dock,
+ reparented windows with hand-drawn frames, desktop icons, and a widget
+ panel.  Every pixel is rendered by the project's own fb.c / font.c /
+ icons.c into an XImage; X provides the window, the events and the
+ transport.
+ .
+ It is the desktop layer of the Lyra distribution, packaged standalone.

@@ -1,0 +1,6 @@
+lyradesk (0.1.1) unstable; urgency=medium
+
+  * Package the standalone desktop for Debian and Ubuntu.
+  * Install an X session entry so display managers list LyraDesk.
+
+ -- Lyra contributors <xiaowu152@users.noreply.github.com>  Thu, 11 Dec 2026 11:57:00 +0000
